@@ -1,115 +1,52 @@
-# 👨‍💻 Luan Schwartz | Developer Portfolio
+# Frontend Starter
 
-\<p align="center">   \<strong>Desenvolvedor Full Stack Júnior\</strong>\<br/>   Transformando ideias em soluções digitais. \</p>
+Modelo reutilizável para novos projetos web com Next.js, React, TypeScript, styled-components e Nexpy Design System. O starter mantém o Pages Router e a organização por páginas, views, componentes, serviços e tema.
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white](https://img.shields.io/badge/Next.js-000000?style=for-the-badge\&logo=next.js\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge\&logo=typescript\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge\&logo=tailwindcss\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black](https://img.shields.io/badge/React-61DAFB?style=for-the-badge\&logo=react\&logoColor=black)" /> \</p>
+## Requisitos
 
-## 📌 Sobre o projeto
+- Node.js 20.9 ou superior
+- pnpm 12
 
-Este repositório contém o desenvolvimento do meu portfólio pessoal, criado para apresentar minha trajetória na área de tecnologia, minhas habilidades técnicas e os projetos que desenvolvi.
-
-O projeto possui uma identidade visual moderna, com tema dark, utilizando tons de preto, grafite e azul tecnológico.
-
-## 🎯 Objetivos
-
-- Apresentar minha experiência e conhecimentos em desenvolvimento.
-- Demonstrar projetos e soluções desenvolvidas.
-- Compartilhar minha evolução profissional.
-- Facilitar o contato para oportunidades profissionais e freelances.
-
-## 🚀 Funcionalidades planejadas
-
-- [ ] Página inicial com apresentação profissional.
-- [ ] Página de projetos.
-- [ ] Página de detalhes individuais dos projetos.
-- [ ] Página sobre mim.
-- [ ] Página de contato.
-- [ ] Layout responsivo.
-- [ ] Animações e transições suaves.
-- [ ] Integração com GitHub e LinkedIn.
-- [ ] Disponibilização do currículo.
-
-## 🛠️ Tecnologias
-
-| Tecnologia   | Utilização               |
-| ------------ | ------------------------ |
-| Next.js      | Framework principal      |
-| React        | Construção de interfaces |
-| TypeScript   | Tipagem estática         |
-| Tailwind CSS | Estilização              |
-| Lucide React | Ícones                   |
-| Git          | Controle de versão       |
-| GitHub       | Hospedagem do código     |
-
-## 📂 Estrutura do projeto
-
-```text
-src/
-├── app/
-│   ├── projetos/
-│   ├── sobre/
-│   ├── contato/
-│   ├── layout.tsx
-│   └── page.tsx
-│
-├── components/
-│   ├── layout/
-│   ├── home/
-│   ├── projects/
-│   ├── about/
-│   └── ui/
-│
-├── constants/
-├── hooks/
-├── types/
-└── utils/
-```
-
-## ⚙️ Como executar o projeto
-
-### Pré-requisitos
-
-- Node.js
-- Yarn
-
-### Instalação
+## Começar
 
 ```bash
-# Clone o repositório
-git clone https://github.com/LuanSchwartz/luan-schwartz-portfolio.git
-
-# Entre na pasta
-cd luan-schwartz-portfolio
-
-# Instale as dependências
-yarn install
-
-# Execute em desenvolvimento
-yarn dev
+pnpm install
+pnpm dev
 ```
 
-Acesse: `http://localhost:3000`
+Abra [http://localhost:3000](http://localhost:3000).
 
-## 📁 Projetos em destaque
+## Comandos
 
-Alguns projetos que farão parte do meu portfólio:
+```bash
+pnpm dev       # desenvolvimento
+pnpm build     # build de produção
+pnpm start     # inicia o build
+pnpm lint      # ESLint
+pnpm typecheck # TypeScript
+pnpm format    # Prettier
+```
 
-- **Grano Safe:** plataforma para gestão e métricas.
-- **UniBus:** sistema de transporte universitário.
-- **Portfolio:** meu espaço profissional na web.
+## Organização
 
-## 👨‍💻 Desenvolvedor
+- `src/pages`: rotas do Pages Router; cada rota importa uma view.
+- `src/views`: composição das telas, organizada por página.
+- `src/components`: componentes reutilizáveis da interface.
+- `src/services`: comunicação com APIs e integrações externas.
+- `src/constants`: valores compartilhados que não são tema visual.
+- `src/types`: tipos compartilhados entre módulos.
+- `src/theme`: tema visual e tipos do tema.
+- `icons`: arquivos SVG ou imagens importados diretamente pelos componentes.
+- `public`: arquivos servidos sem import, como favicon e imagens públicas.
 
-**Luan Schwartz**
+Mantenha as rotas em `src/pages` pequenas: importe a tela correspondente de `src/views`. Para componentes específicos de uma única tela, eles podem ficar junto da view; mova-os para `src/components` quando forem reutilizados.
 
-Desenvolvedor Full Stack Júnior, estudante de Análise e Desenvolvimento de Sistemas no UniSenac.
+## Design System e tema
 
-- GitHub: [@LuanSchwartz](https://github.com/LuanSchwartz)
-- LinkedIn: [luanschwartz-dev](https://linkedin.com/in/luanschwartz-dev/)
-- E-mail: [luanschwartz.dev@gmail.com](mailto\:luanschwartz.dev@gmail.com)
+O `ThemeProvider` do Nexpy Design System e o CSS base são instalados em `src/pages/_app.tsx`. As cores do Design System e os tokens usados por styled-components ficam em `src/theme/theme.ts`. O tipo `DefaultTheme` em `src/theme/styled.d.ts` é derivado desse objeto, então atualize o tema nesse arquivo para manter os estilos tipados.
 
----
+Para iniciar outro projeto, ajuste os tokens de cor em `src/theme/theme.ts` e o conteúdo da tela inicial em `src/views/Home/Home.tsx`.
 
-\<p align="center">
-&#x20; Desenvolvido por \<strong>Luan Schwartz\</strong> 💙
-\</p>
+## API opcional
+
+O arquivo `.env.example` mostra a variável `API_URL`. Se definida no `.env.local`, as chamadas para `/api/v1/*` são encaminhadas para essa origem pelo rewrite de `next.config.ts`. Sem ela, o starter não depende de um backend.

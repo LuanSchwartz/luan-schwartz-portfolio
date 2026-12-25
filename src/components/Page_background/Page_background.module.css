@@ -1,0 +1,61 @@
+.container {
+  position: fixed;
+  z-index: -1;
+  inset: 0;
+  overflow: hidden;
+  background-color: #050914;
+  pointer-events: none;
+}
+
+.glow {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse at top right, rgba(8, 88, 230, 0.2), transparent 55%),
+    radial-gradient(ellipse at bottom left, rgba(0, 191, 255, 0.12), transparent 50%);
+}
+
+.planeRight {
+  position: absolute;
+  top: -120px;
+  right: -120px;
+  width: 560px;
+  height: 560px;
+  transform: rotate(45deg);
+  border-left: 2px solid rgba(0, 191, 255, 0.45);
+  background-color: rgba(11, 18, 34, 0.85);
+  box-shadow: 0 0 50px -10px rgba(0, 191, 255, 0.28);
+}
+
+.planeLeft {
+  position: absolute;
+  bottom: -80px;
+  left: -140px;
+  width: 420px;
+  height: 420px;
+  transform: rotate(-12deg);
+  border-right: 1px solid rgba(8, 88, 230, 0.45);
+  background-color: rgba(3, 6, 13, 0.92);
+}
+
+.beamPrimary {
+  position: absolute;
+  top: 90px;
+  right: 36px;
+  width: 420px;
+  height: 3px;
+  transform: rotate(-45deg);
+  background: linear-gradient(90deg, transparent, #00bfff, transparent);
+  opacity: 0.75;
+}
+
+.beamSecondary {
+  position: absolute;
+  right: 34%;
+  bottom: 84px;
+  width: 320px;
+  height: 1px;
+  transform: rotate(-45deg);
+  background: linear-gradient(90deg, transparent, #0858e6, transparent);
+  opacity: 0.85;
+}
