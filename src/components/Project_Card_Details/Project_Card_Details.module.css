@@ -1,0 +1,58 @@
+.projectCard {
+  position: relative;
+  transition:
+    transform 200ms ease,
+    border-color 200ms ease,
+    box-shadow 200ms ease;
+  animation: cardEnter 500ms cubic-bezier(0.2, 0, 0, 1) both;
+}
+
+.projectCard:hover {
+  z-index: 1;
+  border-color: #00bfff !important;
+  box-shadow: 0 12px 28px -16px rgba(0, 191, 255, 0.7);
+  transform: translateY(-4px);
+}
+
+.projectImage {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+@keyframes cardEnter {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+.projectLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.projectLinkIcon {
+  flex: 0 0 auto;
+  transition: transform 200ms ease;
+}
+
+.projectLink:hover .projectLinkIcon {
+  transform: translateX(3px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .projectCard {
+    animation: none;
+    transition: none;
+  }
+
+  .projectLinkIcon {
+    transition: none;
+  }
+}
