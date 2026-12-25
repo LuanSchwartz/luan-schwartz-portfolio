@@ -6,6 +6,15 @@
   margin-top: 3.2rem;
 }
 
+.emptyState {
+  grid-column: 1 / -1;
+  padding: 2.4rem;
+  border: 1px solid #223451;
+  border-radius: 1.2rem;
+  color: #a7b5cc;
+  text-align: center;
+}
+
 .pageEnter {
   animation: pageEnter 480ms cubic-bezier(0.2, 0, 0, 1) both;
 }

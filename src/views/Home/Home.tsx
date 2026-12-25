@@ -2,7 +2,6 @@ import { Box, Button, Flex, Span, Text } from '@nexpy/design-system'
 import { customTheme } from '@/theme/theme'
 import styles from './Home.module.css'
 import LanguageCard from '@/components/Language_Card/Language_Card'
-import ProjectCard from '@/components/Project_Card/Project_Card'
 import { useRouter } from 'next/router'
 
 export default function Home() {
@@ -236,39 +235,9 @@ const router = useRouter()
               fontWeight='400'
               color='DarkSurface'
             >
-              Alguns dos meus trabalhos e sistemas desenvolvidos recentemente.
+              Novos projetos serão adicionados em breve.
             </Text>
           </Flex>
-          <div className={styles.projectGrid}>
-            <ProjectCard
-              title='UniBus'
-              languages='Next.js • TypeScript • MySQL'
-              description='Sistema de gerenciamento de transporte universitário com acompanhamento de rotas, horários e reserva de assentos.'
-              imageUrl='/images/projeto_unibus.jpeg'
-              link='https://vercel.com/luan-schwartz-s-projects/unibus-frontend'
-            />
-            <ProjectCard
-              title='UniBus'
-              languages='Next.js • TypeScript • MySQL'
-              description='Sistema de gerenciamento de transporte universitário com acompanhamento de rotas, horários e reserva de assentos.'
-              imageUrl='/images/projeto_unibus.jpeg'
-              link='https://vercel.com/luan-schwartz-s-projects/unibus-frontend'
-            />
-            <ProjectCard
-              title='UniBus'
-              languages='Next.js • TypeScript • MySQL'
-              description='Sistema de gerenciamento de transporte universitário com acompanhamento de rotas, horários e reserva de assentos.'
-              imageUrl='/images/projeto_unibus.jpeg'
-              link='https://vercel.com/luan-schwartz-s-projects/unibus-frontend'
-            />
-            <ProjectCard
-              title='UniBus'
-              languages='Next.js • TypeScript • MySQL'
-              description='Sistema de gerenciamento de transporte universitário com acompanhamento de rotas, horários e reserva de assentos.'
-              imageUrl='/images/projeto_unibus.jpeg'
-              link='https://vercel.com/luan-schwartz-s-projects/unibus-frontend'
-            />
-          </div>
           <Flex alignItems='center' justifyContent='center' mt='3.2rem'>
             <Button onClick={() => router.push('/projetos')}
               bg='SurfaceContainerLow'

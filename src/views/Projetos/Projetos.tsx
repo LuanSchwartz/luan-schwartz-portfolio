@@ -26,56 +26,7 @@ const filters: { label: string; value: ProjectFilter }[] = [
   { label: 'APIs', value: 'API' },
 ]
 
-const projects: Project[] = [
-  {
-    id: 'unibus-frontend-1',
-    title: 'UniBus',
-    languages: 'Next.js • TypeScript • MySQL',
-    description:
-      'Sistema de gerenciamento de transporte universitário com acompanhamento de rotas, horários e reserva de assentos.',
-    imageUrl: '/images/projeto_unibus.jpeg',
-    link: 'https://vercel.com/luan-schwartz-s-projects/unibus-frontend',
-    repository_Link:'https://github.com/LuanSchwartz/luan-schwartz-portfolio',
-    status: ['Frontend'],
-    ano: '2023',
-  },
-  {
-    id: 'unibus-frontend-2',
-    title: 'UniBus',
-    languages: 'Next.js • TypeScript • MySQL',
-    description:
-      'Sistema de gerenciamento de transporte universitário com acompanhamento de rotas, horários e reserva de assentos.',
-    imageUrl: '/images/projeto_unibus.jpeg',
-    link: 'https://vercel.com/luan-schwartz-s-projects/unibus-frontend',
-    repository_Link:'https://github.com/LuanSchwartz/luan-schwartz-portfolio',
-    status: ['Frontend'],
-    ano: '2023',
-  },
-  {
-    id: 'unibus-api',
-    title: 'UniBus',
-    languages: 'Next.js • TypeScript • MySQL',
-    description:
-      'Sistema de gerenciamento de transporte universitário com acompanhamento de rotas, horários e reserva de assentos.',
-    imageUrl: '/images/projeto_unibus.jpeg',
-    link: 'https://vercel.com/luan-schwartz-s-projects/unibus-frontend',
-    repository_Link:'https://github.com/LuanSchwartz/luan-schwartz-portfolio',
-    status: ['API'],
-    ano: '2023',
-  },
-  {
-    id: 'unibus-backend',
-    title: 'UniBus',
-    languages: 'Next.js • TypeScript • MySQL',
-    description:
-      'Sistema de gerenciamento de transporte universitário com acompanhamento de rotas, horários e reserva de assentos.',
-    imageUrl: '/images/projeto_unibus.jpeg',
-    link: 'https://vercel.com/luan-schwartz-s-projects/unibus-frontend',
-    repository_Link:'https://github.com/LuanSchwartz/luan-schwartz-portfolio',
-    status: ['Backend'],
-    ano: '2023',
-  },
-]
+const projects: Project[] = []
 
 export default function Projetos() {
   const [activeFilter, setActiveFilter] = useState<ProjectFilter>('Todos')
@@ -160,9 +111,15 @@ export default function Projetos() {
         </Flex>
 
         <div className={styles.projectGrid}>
-          {visibleProjects.map(project => (
-            <ProjectCardDetails key={project.id} {...project} />
-          ))}
+          {visibleProjects.length ? (
+            visibleProjects.map(project => (
+              <ProjectCardDetails key={project.id} {...project} />
+            ))
+          ) : (
+            <div className={styles.emptyState} role='status'>
+              Novos projetos serão adicionados em breve.
+            </div>
+          )}
         </div>
       </Flex>
     </Flex>
