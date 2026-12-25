@@ -1,0 +1,110 @@
+.pageEnter {
+  animation: pageEnter 480ms cubic-bezier(0.2, 0, 0, 1) both;
+}
+
+@keyframes pageEnter {
+  from {
+    opacity: 0;
+    transform: translateY(1.2rem);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.sendButton {
+  transition:
+    transform 180ms ease,
+    box-shadow 180ms ease,
+    filter 180ms ease;
+}
+
+.sendButton:hover {
+  filter: brightness(1.1);
+  box-shadow: 0 0.8rem 1.8rem -1rem rgba(0, 191, 255, 0.9);
+  transform: translateY(-2px);
+}
+
+.sendButton:active {
+  transform: translateY(0) scale(0.98);
+}
+
+.sendIcon {
+  transition: transform 180ms ease;
+}
+
+.sendButton:hover .sendIcon {
+  transform: translate(3px, -2px) rotate(8deg);
+}
+
+.contactSelect :global(label) {
+  display: block !important;
+  color: #e6eeff !important;
+  margin: 0 0 0.5rem !important;
+}
+
+.contactSelect > :global(div) {
+  outline-color: #1e3256 !important;
+}
+
+.contactSelect > :global(div:nth-of-type(2)) {
+  border-bottom-color: #1e3256 !important;
+}
+
+.contactSelect > :global(p:empty) {
+  display: none;
+  min-height: 0;
+  margin: 0;
+}
+
+.contactSelect :global(.contact-select__control) {
+  min-height: 4.6rem;
+  background-color: #03060d !important;
+  border: 1px solid #1e3256 !important;
+  border-radius: 0.6rem;
+  box-shadow: none !important;
+  outline: none !important;
+}
+
+.contactSelect :global(.contact-select__control:hover),
+.contactSelect :global(.contact-select__control--is-focused) {
+  border-color: #1e3256 !important;
+  box-shadow: none !important;
+}
+
+.contactSelect :global(.contact-select__single-value),
+.contactSelect :global(.contact-select__input-container) {
+  color: #e6eeff !important;
+}
+
+.contactSelect :global(.contact-select__placeholder) {
+  color: #a8b8d8 !important;
+}
+
+.contactSelect :global(.contact-select__menu) {
+  background-color: #0b1222;
+  border: 1px solid #1e3256;
+}
+
+.contactSelect :global(.contact-select__option) {
+  color: #e6eeff;
+}
+
+.contactSelect :global(.contact-select__option--is-focused) {
+  background-color: #172440;
+}
+
+.contactSelect :global(.contact-select__option--is-selected) {
+  background-color: #0858e6;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pageEnter,
+  .sendButton,
+  .sendIcon {
+    animation: none;
+    transition: none;
+  }
+}

@@ -3,8 +3,11 @@ import { customTheme } from '@/theme/theme'
 import styles from './Home.module.css'
 import LanguageCard from '@/components/Language_Card/Language_Card'
 import ProjectCard from '@/components/Project_Card/Project_Card'
+import { useRouter } from 'next/router'
 
 export default function Home() {
+const router = useRouter()
+
   return (
     <>
       <Flex p='6.4rem 3.2rem' m='0 7.4rem' gap='6.4rem' direction='column'>
@@ -96,7 +99,7 @@ export default function Home() {
               atenção rigorosa à experiência do usuário.
             </Text>
             <Flex gap='0.8rem'>
-              <Button
+              <Button onClick={() => router.push('/projetos')}
                 bg='PrimaryContainer'
                 p='1.2rem 2.4rem !important'
                 borderRadius='5rem'
@@ -123,7 +126,7 @@ export default function Home() {
                   <path d='m12 5 7 7-7 7' />
                 </svg>
               </Button>
-              <Button
+              <Button onClick={() => router.push('/contato')}
                 bg='SurfaceContainerLow'
                 p='1.2rem 2.4rem !important'
                 borderRadius='5rem'
@@ -267,7 +270,7 @@ export default function Home() {
             />
           </div>
           <Flex alignItems='center' justifyContent='center' mt='3.2rem'>
-            <Button
+            <Button onClick={() => router.push('/projetos')}
               bg='SurfaceContainerLow'
               p='1.2rem 2.4rem !important'
               borderRadius='5rem'
