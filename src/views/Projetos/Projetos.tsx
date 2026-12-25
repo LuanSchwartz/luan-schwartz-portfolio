@@ -85,7 +85,12 @@ export default function Projetos() {
       : projects.filter(project => project.status.includes(activeFilter))
 
   return (
-    <Flex p='6.4rem 3.2rem' m='0 7.4rem' direction='column'>
+    <Flex
+      className={styles.pageEnter}
+      p='6.4rem 3.2rem'
+      m='0 7.4rem'
+      direction='column'
+    >
       <Flex direction='column'>
         <Flex direction='column' gap='0.4rem'>
           <Text
