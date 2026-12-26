@@ -155,9 +155,15 @@ export default function Projetos() {
         </Flex>
 
         <div className={styles.projectGrid}>
-          {visibleProjects.map(project => (
-            <ProjectCardDetails key={project.id} {...project} />
-          ))}
+          {visibleProjects.length ? (
+            visibleProjects.map(project => (
+              <ProjectCardDetails key={project.id} {...project} />
+            ))
+          ) : (
+            <div className={styles.emptyState} role='status'>
+              Novos projetos serão adicionados em breve.
+            </div>
+          )}
         </div>
       </Flex>
     </Flex>
