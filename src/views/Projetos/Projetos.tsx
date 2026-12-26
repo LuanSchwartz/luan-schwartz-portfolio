@@ -14,7 +14,7 @@ type Project = {
   description: string
   imageUrl: string
   link: string
-  repository_Link:string,
+  repository_Link: string
   status: ProjectStatus[]
   ano: string
 }
@@ -35,7 +35,7 @@ const projects: Project[] = [
       'Sistema de gerenciamento de transporte universitário com acompanhamento de rotas, horários e reserva de assentos.',
     imageUrl: '/images/projeto_unibus.jpeg',
     link: 'https://vercel.com/luan-schwartz-s-projects/unibus-frontend',
-    repository_Link:'https://github.com/LuanSchwartz/luan-schwartz-portfolio',
+    repository_Link: 'https://github.com/LuanSchwartz/luan-schwartz-portfolio',
     status: ['Frontend'],
     ano: '2023',
   },
@@ -47,7 +47,7 @@ const projects: Project[] = [
       'Sistema de gerenciamento de transporte universitário com acompanhamento de rotas, horários e reserva de assentos.',
     imageUrl: '/images/projeto_unibus.jpeg',
     link: 'https://vercel.com/luan-schwartz-s-projects/unibus-frontend',
-    repository_Link:'https://github.com/LuanSchwartz/luan-schwartz-portfolio',
+    repository_Link: 'https://github.com/LuanSchwartz/luan-schwartz-portfolio',
     status: ['Frontend'],
     ano: '2023',
   },
@@ -59,7 +59,7 @@ const projects: Project[] = [
       'Sistema de gerenciamento de transporte universitário com acompanhamento de rotas, horários e reserva de assentos.',
     imageUrl: '/images/projeto_unibus.jpeg',
     link: 'https://vercel.com/luan-schwartz-s-projects/unibus-frontend',
-    repository_Link:'https://github.com/LuanSchwartz/luan-schwartz-portfolio',
+    repository_Link: 'https://github.com/LuanSchwartz/luan-schwartz-portfolio',
     status: ['API'],
     ano: '2023',
   },
@@ -71,7 +71,7 @@ const projects: Project[] = [
       'Sistema de gerenciamento de transporte universitário com acompanhamento de rotas, horários e reserva de assentos.',
     imageUrl: '/images/projeto_unibus.jpeg',
     link: 'https://vercel.com/luan-schwartz-s-projects/unibus-frontend',
-    repository_Link:'https://github.com/LuanSchwartz/luan-schwartz-portfolio',
+    repository_Link: 'https://github.com/LuanSchwartz/luan-schwartz-portfolio',
     status: ['Backend'],
     ano: '2023',
   },
@@ -85,12 +85,7 @@ export default function Projetos() {
       : projects.filter(project => project.status.includes(activeFilter))
 
   return (
-    <Flex
-      className={styles.pageEnter}
-      p='6.4rem 3.2rem'
-      m='0 7.4rem'
-      direction='column'
-    >
+    <Flex className={styles.pageEnter} p='6.4rem 3.2rem' m='0 7.4rem' direction='column'>
       <Flex direction='column'>
         <Flex direction='column' gap='0.4rem'>
           <Text

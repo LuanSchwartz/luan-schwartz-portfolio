@@ -1,0 +1,50 @@
+.pageEnter {
+  animation: pageEnter 480ms cubic-bezier(0.2, 0, 0, 1) both;
+}
+
+@keyframes pageEnter {
+  from {
+    opacity: 0;
+    transform: translateY(1.2rem);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.serviceGrid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.primaryButton {
+  gap: 0.8rem;
+  box-shadow: 0 0 24px -4px rgba(0, 102, 255, 0.65);
+}
+
+.primaryButton:hover {
+  background-color: #4f9bff !important;
+  box-shadow: 0 0 28px -4px rgba(0, 102, 255, 0.85);
+  transform: translateY(-2px);
+}
+
+.primaryButton:hover .primaryIcon {
+  transform: translateX(3px);
+}
+
+@media (max-width: 768px) {
+  .serviceGrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pageEnter,
+  .sendButton,
+  .sendIcon {
+    animation: none;
+    transition: none;
+  }
+}
+

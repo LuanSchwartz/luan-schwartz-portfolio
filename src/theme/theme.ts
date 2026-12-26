@@ -29,7 +29,7 @@ export const customTheme = {
     PrimaryContainer: '#0858E6',
     SurfaceVariant: '#1E3256',
     SurfaceContainerHigh: '#172440',
-    Success:'#34D399',
-    SurfaceDim:'#03060D',
+    Success: '#34D399',
+    SurfaceDim: '#03060D',
   },
 }

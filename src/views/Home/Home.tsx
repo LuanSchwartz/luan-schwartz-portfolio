@@ -6,7 +6,7 @@ import ProjectCard from '@/components/Project_Card/Project_Card'
 import { useRouter } from 'next/router'
 
 export default function Home() {
-const router = useRouter()
+  const router = useRouter()
 
   return (
     <>
@@ -99,7 +99,8 @@ const router = useRouter()
               atenção rigorosa à experiência do usuário.
             </Text>
             <Flex gap='0.8rem'>
-              <Button onClick={() => router.push('/projetos')}
+              <Button
+                onClick={() => router.push('/projetos')}
                 bg='PrimaryContainer'
                 p='1.2rem 2.4rem !important'
                 borderRadius='5rem'
@@ -126,7 +127,8 @@ const router = useRouter()
                   <path d='m12 5 7 7-7 7' />
                 </svg>
               </Button>
-              <Button onClick={() => router.push('/contato')}
+              <Button
+                onClick={() => router.push('/contato')}
                 bg='SurfaceContainerLow'
                 p='1.2rem 2.4rem !important'
                 borderRadius='5rem'
@@ -270,7 +272,8 @@ const router = useRouter()
             />
           </div>
           <Flex alignItems='center' justifyContent='center' mt='3.2rem'>
-            <Button onClick={() => router.push('/projetos')}
+            <Button
+              onClick={() => router.push('/projetos')}
               bg='SurfaceContainerLow'
               p='1.2rem 2.4rem !important'
               borderRadius='5rem'
